@@ -1,4 +1,4 @@
-# GodPrompt MCP Server
+# Tomi Šeregi
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GodPrompt MCP Server is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tomiseregi.si/
+GodPrompt MCP Server is an open-source (MIT) AI coding workflow published by Tomi Šeregi, a software engineer based in Ljubljana, Slovenia. It packages the GodPrompt engineering workflow (classify the task, understand the codebase, plan the smallest change, execute, verify the evidence and report) as a portable Agent Skill and a TypeScript Model Context Protocol server for Claude Code, Codex, Cursor and other MCP clients. Its read-only MCP tools provide task routing, test-driven development, debugging and verification-gate guidance and review caller-supplied evidence; they do not run tests or deploy code. It is distributed on npm and as an MCPB bundle, and it is listed in the MCP Registry and on Glama.
+
+**Areas:** Company · MCP · Model Context Protocol · AI Coding · Agent Skills · Developer Tools · Software Engineering · Open Source
+
+## Tomi Šeregi on APIs.io
+
+Everything profiled for Tomi Šeregi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tomiseregi-si/](https://apis.io/providers/tomiseregi-si/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [GodPrompt MCP Server](https://apis.io/apis/tomiseregi-si/god-prompt-mcp/) — Hosted (streamable HTTP, no authentication) and local stdio (npm god-prompt-mcp, MCPB bundle) Model Context Protocol server exposing 22 public read-only…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Tomiseregi Si Mcp Tools List](https://apis.io/schemas/tomiseregi-si/tomiseregi-si-mcp-tools-list/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tomi Šeregi Authentication](https://apis.io/security/tomiseregi-si/tomiseregi-si-authentication/)
+- [Tomi Šeregi Domain Security](https://apis.io/security/tomiseregi-si/tomiseregi-si-domain-security/)
+- [Tomi Šeregi Vulnerability Disclosure](https://apis.io/security/tomiseregi-si/tomiseregi-si-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tomi Šeregi Plans Pricing](https://apis.io/plans/tomiseregi-si/tomiseregi-si-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tomi Šeregi Rate Limits](https://apis.io/rate-limits/tomiseregi-si/tomiseregi-si-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tomiseregi.si/projects/god-prompt)
+- [Support](https://tomiseregi.si/contact)
+- [Privacy policy](https://tomiseregi.si/privacy)
+- [GitHub](https://github.com/AKzar1el)
+
+## API Evangelist rating
+
+**Kin Score 24.6** — emerging · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 8.6 |
+| Contract governance | 16.4 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 8.5 |
+
+**Agent readiness 17.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | open |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tomiseregi-si/](https://apis.io/providers/tomiseregi-si/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tomi Šeregi: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tomiseregi-si/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
